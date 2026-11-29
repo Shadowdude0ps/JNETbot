@@ -1,0 +1,13 @@
+{
+  "name": "backgroundbot",
+  "version": "2.0.0",
+  "description": "Roblox background-check Discord bot: region/country config, check-once screening, cross-server sightings, JointNet integration",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "discord.js": "^14.22.1",
+    "dotenv": "^16.4.5",
+    "mongodb": "^6.10.0"
+  }
+}
